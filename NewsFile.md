@@ -1,5 +1,6 @@
-# =========================
-## The Relax Monkey V2
-# =========================
+=================================
+      THE RELAX MONKEY V2        
+=================================
 
-Comming Soon To Applab + Meta Quest Link App!
+Coming Soon To AppLab & Meta Quest Link App!
+Stay tuned for updates, beta keys, and direct store access links.
